@@ -3,12 +3,12 @@ using namespace std;
 
 int main()
 {
-    int rollNo[5];
+    int rollNo[26];
 
 
-    cout << "Enter roll numbers of 5 students:" << endl;
+    cout << "Enter roll numbers of 26 students:" << endl;
 
-    for (int i = 0; i < 5; i++)
+    for (int i = 0; i < 26; i++)
     {
         cout << "Enter roll number " << i + 1 << ": ";
         cin >> rollNo[i];
@@ -17,7 +17,7 @@ int main()
 
     cout << "\nRoll numbers entered by the user:" << endl;
 
-    for (int i = 0; i < 5; i++)
+    for (int i = 0; i < 26; i++)
     {
         cout << rollNo[i] << endl;
     }
